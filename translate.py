@@ -39,15 +39,22 @@ Rules:
 
 def simplify_note(raw_note: str) -> dict:
     response = client.chat.completions.create(
-        model="openrouter/free",
+        model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": f"Translate this discharge note:\n\n{raw_note}"}
         ],
-        temperature=0.1,  # Low temperature keeps numbers accurate and prevents creativity
+        temperature=0.2,  # Low temperature keeps numbers accurate and prevents creativity
+        max_tokens=4000,
+        extra_body={"reasoning": {"effort": "none"}},
     )
-    
-    content = response.choices[0].message.content.strip()
+    msg = response.choices[0].message
+    if not msg.content:
+        raise ValueError(
+            f"Empty model response (finish_reason={response.choices[0].finish_reason}, refusal={getattr(msg, 'refusal', None)})"
+        )
+
+    content = msg.content.strip()
     
     # Clean up markdown code fences if the model wraps JSON in ```json ... ```
     if content.startswith("```"):
