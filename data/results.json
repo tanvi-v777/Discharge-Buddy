@@ -1,0 +1,9 @@
+{
+  "notes_evaluated": 15,
+  "avg_grade_before": 9.6,
+  "avg_grade_after": 8.3,
+  "med_recall_pct": 97.2,
+  "dose_green_pct": 71.8,
+  "error_catch_rate_pct": 100.0,
+  "caught_count": "5/5"
+}
