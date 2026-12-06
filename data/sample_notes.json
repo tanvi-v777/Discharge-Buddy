@@ -1,0 +1,179 @@
+[
+  {
+    "id": 1,
+    "title": "Heart Failure With Mitral Regurgitation Discharge",
+    "note": "Dear Ms. ___,  \n\nIt was a pleasure caring for you at ___.  \n\nWHY WAS I IN THE HOSPITAL?  \n==========================   \n- You were admitted because of weight gain and shortness of \nbreath  \n\nWHAT HAPPENED IN THE HOSPITAL?  \n==============================  \n- You were admitted to the hospital because you had been gaining \nweight and had been accumulating fluid in your lungs and legs.\n- This is due to your heart failure and valve problem (mitral \nregurgitation), as your heart does not pump hard enough and \nfluid backs up into your lungs and legs.\n- You were given a diuretic medication through the IV to help \nget the fluid out.\n- Once you were back to your normal weight, the IV medication \nwas stopped and you were put on an oral medication to help \nprevent you from re-accumulating fluid.\n- You improved considerably and were ready to leave the \nhospital.  \n \nWHAT SHOULD I DO WHEN I LEAVE THE HOSPITAL?  \n============================================  \n- You are being discharged to a rehab facility. The following \nare the instructions that we are giving the rehab in order to \nmonitor your volume status:\n- Please weigh Mrs. ___ daily. Her weight on discharge is \n58.0 kg (127.87 lb)\n- If her weight goes up by more than 3lbs, please call her \ncardiologists office at ___\n- If you do not hear from the cardiology office, please do the \nfollowing to prevent her from becoming volume overloaded:\n----- Increase her Torsemide from 40mg DAILY to 40mg TWICE DAILY \nuntil her weight is back down to 127 pounds\n----- When her weight is back down to 127 pounds, decrease the \nTorsemide back down to 40mg DAILY\n\nWHAT SHOULD I DO WHEN I GO HOME FROM REHAB?\n=============================================\n- Please weigh yourself daily\n- Your weight at discharge from the hospital was 58.0 kg (127.87 \nlb). \n- Please weigh yourself the first day that you are home from \nrehab and record this as your new dry weight\n- Weigh yourself every morning\n- If your weight goes up by more than 3 pounds, please call your \ncardiology office at ___\n\nMedication changes:\n[] Stopped Bumex 4 mg daily\n[] Started 40 mg torsemide daily\n[] Decreased apixaban from 5 mg to 2.5 mg twice daily\n[] Increased digoxin from 0.125 mg every 2 days to daily\n[] Started Metoprolol 25 QHS XL daily\n[] Held tramadol given risk for delirium\n[] Decreased allopurinol from 300 mg to 100 mg daily\n\nThank you for allowing us to be involved in your care, we wish \nyou all the best!  \nYour ___ Healthcare Team  \n\nWeigh yourself every morning, call MD if weight goes up more \nthan 3 lbs.",
+    "expected_meds": [
+      "Torsemide",
+      "Apixaban",
+      "Digoxin",
+      "Metoprolol",
+      "Allopurinol"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "RSV-Triggered Asthma Exacerbation Discharge",
+    "note": "Dear ___,\n\nIt was a privilege taking care of you at ___.\n\nWHY WAS I IN THE HOSPITAL?\n- You were having difficulty breathing and were found to have an \nasthma attack, as well as fast heart rates (\"afib with ___.\n\nWHAT HAPPENED TO ME WHEN I WAS IN THE HOSPITAL?\n- We found that you had a virus (\"RSV\") that triggered your \nasthma attack and afib with fast heart rates\n- We gave you steroids and respiratory therapy to treat your \nasthma\n- We gave you medications (\"metoprolol\" and \"diltiazem\") to \ntreat your afib with fast heart rates\n- We noted you had high liver enzymes\n- An ultrasound of your liver did not show acute changes\n\nWHAT SHOULD I DO AFTER THE HOSPITAL?\n- Please take your medications as directed. The following \nchanged:\n   *NEW*\n    . Diltiazem Extended Release 180mg PO daily\n    . Ipratropium Bromide 1 nebulizer q6h PRN difficulty \nbreathing\n    . Pantoprazole 40mg PO daily\n    . Prednisone TAPER\n        ___ to ___: 40mg daily\n        ___ to ___: 30mg daily\n        ___ to ___: 20mg daily\n        ___ to ___: 10mg daily\n        ___ onwards:      off\n   *CHANGED*\n    . Metoprolol XL 100mg PO daily -> 100mg PO qAM, 50mg PO qHS\n    . Warfarin 6mg (M/T/Th/F/Sa), 7mg (___) -> 4mg daily\n   *STOPPED*\n    . None\n- Please keep your appointments as below.\n\nWe wish you the best!\nYour ___ Care Team",
+    "expected_meds": [
+      "Diltiazem",
+      "Ipratropium Bromide",
+      "Pantoprazole",
+      "Prednisone",
+      "Metoprolol XL",
+      "Warfarin"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Acute Ischemic Stroke Discharge",
+    "note": "Mr. ___,\n\nYou were hospitalized due to symptoms of SPEECH DIFFICULTY \n(APHASIA) and ___ WEAKNESS due to an ACUTE ISCHEMIC \nSTROKE. You were treated with intravenous tPA and ___ \ntherapy. Your risk factors for stroke were assessed. You have a \ncondition called PAROXYSMAL ATRIAL FIBRILLATION where one of the \ntop chambers of your heart does not beat/contract well, \nsometimes causing the formation of small clots that can travel \nto the brain. We would like to help you prevent further stroke.\n\nWe are changing your medications as follows:\n1. We have started WARFARIN 5 MG one tablet daily for stroke \nprevention. Another medication, ENOXAPARIN will be injected \ntwice daily until your warfarin is therapeutic (a blood INR \nlevel will be drawn, and it should be between ___. This will be \nfollowed by your PCP.\n2. We have started ATORVASTATIN 20 MG one tablet daily to \ncontrol your cholesterol.\n3. We have started LISINOPRIL 15 MG daily to control your blood \npressure.\n4. We have changed your Dilantin/phenytoin to LEVETIRACETAM 500 \nMG one tablet TWICE DAILY for seizure prevention.\n5. We have started METOPROLOL TARTRATE 12.5 MG three times daily \nto control your heart rate for your atrial fibrillation.\n6. Please continue other medications as prescribed.\n\nPlease followup with Dr. ___ in Neurology as listed below \nfor further management of stroke prevention.\n\nIf you experience any of the symptoms below, please seek medical \nattention.\n\nIt was a pleasure providing you with medical care during this \nhospitalization.",
+    "expected_meds": [
+      "Warfarin",
+      "Enoxaparin",
+      "Atorvastatin",
+      "Lisinopril",
+      "Levetiracetam",
+      "Metoprolol Tartrate"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Diabetic Ketoacidosis Discharge",
+    "note": "Dear Mr. ___,\n\nYou were admitted to the hospital for progressive weakness and \nwere found to have very elevated blood sugar and a diabetic \nketoacidosis. You were treated with insulin, fluids and \nelectrolytes, and this resolved. During your hospitalization, \nyou were found to have a pneumonia and treated with antibiotics. \nA chest CT ___ showed new lung lesions. They may be related \nto your melanoma, but we cannot rule out infection as a cause \nincluding fungal or less likely myobacterial infection. Fungal \nlab studies were sent. We discussed that work-up of these \nlesions was not yet complete, and that further workup would \ninclude sputum testing to rule out tuberculosis. However, you \nand your family decided that it was important for you to go home \ntoday. Your outpatient oncology team will arrange for additional \ninfectious disease follow-up pending initial results. \n\nChanges to your medications include:\n- inject 30 units of insulin glargine (Lantus) subcutaneously in \nthe morning and 20 units of insulin glargine (Lantus) \nsubcutaneously at bedtime\n- inject Humalog subcutaneously with meals per sliding scale\n- take dexamethasone 4mg every 12 hours  \n- apply one 4mg Androderm patch to your skin each day (and \nremove old patch)\n- start levofloxacin 750mg daily for 5 more days\n- start levothyroxine 88mcg daily\n- oxycodone 5mg every 6 hours as needed for pain\n- start docusate and senna as needed for constipation (because \noxycodone can cause constipation)\n\nIt was a pleasure taking care of you during your hospitalization \nand we wish you all the best going forward.",
+    "expected_meds": [
+      "Insulin Glargine",
+      "Humalog",
+      "Dexamethasone",
+      "Androderm",
+      "Levofloxacin",
+      "Levothyroxine",
+      "Oxycodone",
+      "Docusate",
+      "Senna"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Cirrhosis With Small-Bowel Bleeding Discharge",
+    "note": "Dear Ms. ___,\n\nIt was a pleasure to be involved with your care at ___. You \nwere admitted to the hospital when you presented with shortness \nof breath.  There was concern regarding ongoing bleeding in your \ngastrointestinal tract.  You were started on medication to \nprotect you from this bleed. You underwent a series of \nprocedures, including a removal of fluid from you belly, as well \nas a scoping procedure to examine the possibility of bleeding \nwithin your stomach and small bowel. There was one site of \nbleeding that was noticed within the small intestine, and this \nwas clipped such that you remained stable and required no \nfurther blood transfusions over the course of you hospital stay. \nYou were also treated for withdrawal from alcohol, which you had \nprior to arriving.  Upon completion of your hospital course you \nwere not exhibiting any symptoms of alcohol withdrawal.   You \nwere also treated for a urinary tract infection which was \ndiagnosed while you were in the hospital.\n\nWe have made adjustment to your medications. You will need to \ncontinue to take a water pill, called furosemide( lasix), and a \nmedication these medications to control the amount of fluid that \naccumulates in her belly.  You will take 40mg of furosemide and \n100mg of spironolactone in the morning and 20mg of furosemide \nand 50mg of spironolactone in the afternoon.  We encourage you \nto weigh yourself daily, and report any changes in your way to \nyour primary care doctor.   \n\nWe have also placed to back on your previous home medications \ncalled lactulose and rifaximin.  Given your ongoing cirrhosis \nand history of a condition called hepatic encephalopathy, it is \nsafest for you to be on these medications while you are at home. \nAlso for your depression we have placed you back on your \nmedication called sertraline. Given that you had evidence of \nbleeding in your small bowel, you were started on a medication \ncalled pantoprazole that will reduce the effect of acid in your \nstomach.\n\nWe encourage you to continue counseling and outpatient therapy \nregarding alcohol use.\n\nPlease follow-up with her primary care doctor as well as your \nliver doctor as scheduled below.  Please see her primary care \ndoctor in ___ within a week of leaving the hospital as your \ndiuretics need to be carefully monitored.\n\nIt was a pleasure to be involved with your care.\n\nYour ___ Team",
+    "expected_meds": [
+      "Furosemide",
+      "Spironolactone",
+      "Lactulose",
+      "Rifaximin",
+      "Sertraline",
+      "Pantoprazole"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ulcerative Colitis Flare With Clostridium difficile Discharge",
+    "note": "Dear Mr. ___,\n\nIt was a pleasure taking care of you at the ___ \n___. You were admitted for abdominal pain \nand bloody diarrhea. Although these symptoms were consistent \nwith a flare up of your ulcerative colitis, you were also found \nto have an infection called Clostridium difficile. The \ngastroenterology team evaluated you. You were started on oral \nantibiotics for your infection and intravenous steroids for \ncolitis. However, your symptoms did not improve so you were \nstarted on immunosuppresants to treat a presumed ulcerative \ncolitis flare. As your symptoms improved, we stopped the \nimmunosuppressants and continued you on oral steroids. \n\nPlease continue taking oral steroids at home. Please follow up \nwith \nDr. ___ your gastroenterologist, Dr. ___. \n\nWhile admitted it was also discovered that you had anemia, which \nis likely due to your chronic gastrointestinal bleeding, it was \nstable during your stay. We sent iron studies and found that you \nhad an iron deficiency. You were also found to be deficient in \nVitamin D, so you were repleted with oral supplements, which you \nshould continue as directed by your outpatient provider. \n\nYou should CONTINUE taking:\nMesalamine ___ 1600mg four times daily\n\nPlease CHANGE \nPrednisone 40 mg by mouth daily for 10 days, then take 30 mg for \n10 days, then take 20 mg for 10 days, and then decrease by 5 mg \neach week after that\n\nYou should START taking:\nVitamin D 50,000 units once weekly for 8 weeks\nFerrous sulfate 325 mg daily \n \nPlease take the rest of your medications as prescribed and \nfollow up with your doctors as ___.",
+    "expected_meds": [
+      "Mesalamine",
+      "Prednisone",
+      "Vitamin D",
+      "Ferrous Sulfate"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "HIV/AIDS With PCP Pneumonia and Cryptococcal Infection Discharge",
+    "note": "Dear Mr. ___,\n\nYou were admitted to the hospital with fever and shortness of \nbreath.  You were found to have AIDS with PCP pneumonia and ___ \nfungal infection called cryptococcus in both your lungs and \nblood.  You were started on multiple antibiotics and steroids \nfor these infections.  In addition, you were started on \nantiretroviral therapy for your HIV.  \n\nYou were also found to have hepatitis C, a viral infection of \nthe liver.  You will need to follow-up with the infectious \ndisease doctors for consideration of treatment.\n\nBecause you most likely had a reaction to the medication called \n\"Bactrim\" (sulfamethoxazole and trimethoprim), you should report \nthis as an allergy to future providers. \n\nIt will be critically important that you take your medications \nas prescribed and follow-up with your outpatient providers.\n\nA brief summary of the new medications you have been prescribed \nat discharge is as follows:\n-Prednisone 20 mg once daily from ___\n-Clindamycin 600 mg three times daily from ___\n-Primaquine 30 mg once daily from ___\n-Biktarvy (bictegravir, emtricitabine & tenofovir alafenamide) \nonce daily starting ___ (continuing indefinitely)\n-Fluconazole 800 mg once daily starting ___, to continue at \nleast 8 weeks (this will be determined by the infectious disease \nteam)\n-atovaquone 1500 mg once daily starting ___\n\nPlease contact the infectious disease team with any questions \nabout these medications after your discharge from the hospital. \n\nWith very best wishes,\n___ Medicine",
+    "expected_meds": [
+      "Prednisone",
+      "Clindamycin",
+      "Primaquine",
+      "Biktarvy",
+      "Fluconazole",
+      "Atovaquone"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Lymphoma With Leptomeningeal Involvement Discharge",
+    "note": "Dear Mr. ___,\n\nIt was a pleasure taking care of you during your hospital stay \nat ___! You were admitted due \nto severe pain in your lower back that radiated down both your \nlegs. You were started on steroid treatment and an MRI was done \nof your spine. It showed that the leptomeningial involvement of \nthe lymphoma was stable. Therefore, you were started on cycle #2 \nof high-dose methotrexate, as well as rituximab. You tolerated \nthese treatments well, and cleared your methotrexate very well.  \nOf note, you were found to have a mass on your left adrenal \ngland and a small defect in an artery on the left side of your \nneck, both of which should be followed up with imaging as an \noutpatient.\n\nPlease make the following changes to your medications.\nPlease START taking:\n# Leucovorin 20 mg by mouth every 6 hours for 2 days\n# Bactrim SS 1 tablet by mouth daily\n# Pantoprazole 40 mg by mouth daily\n# Acyclovir 400 mg by mouth every 8 hours\n# Dexamethasone 4mg by mout every 8 hours\n# Please INCREASE oxycodone extended release to 40 mg by mouth \nevery 8 hours.\n# Please restart your aspirin at 162 mg daily on ___\n\nContinue all of your other medications as you had prior to this \nadmission.\n\nIt is important that you keep all of your follow-up \nappointments, as listed below.  \n\nWishing you all the best!\n\nThere were no other changes made to your medications. Please \ncontinue taking your home medications as prescribed.",
+    "expected_meds": [
+      "Leucovorin",
+      "Bactrim SS",
+      "Pantoprazole",
+      "Acyclovir",
+      "Dexamethasone",
+      "Oxycodone",
+      "Aspirin"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Left Hip Fracture Repair Discharge",
+    "note": "Dear ___,\n\n___ were evaluated for your left hip pain and were found to have \na fracture. Orthopedic surgery recommended ___ undergo operative \nrepair.  ___ underwent surgical repair of your left hip fracture \nand tolerated the procedure well.  Physical therapy worked with \n___ during your post-operative course and recommended \nrehabilitation. During your evaluation in the Emergency \nDeparment ___ developed chest pain and SOB and required oxygen. \nA chest x-ray showed no evidence of pneumonia or traumatic \ninjury. Your cardiac enzymes were negative for any evidence of \nheart attack.  Over the course of your hospital stay ___ \ndeveloped slightly increased difficulty of breathing.  ___ were \nfound to have fluid in your lungs and your responded well to \ndiuresis with lasix.\n\nWe have made the following changes to your medications:\n# ADD lovenox 40mg nightly\n# ADD lasix 20mg PO daily\n# ADD oxycodone 2.5mg every four hours as needed for pain\n# ADD neutrophos packet daily\n\n___ Instructions:\nWBAT, ROMAT LLE",
+    "expected_meds": [
+      "Lovenox",
+      "Lasix",
+      "Oxycodone",
+      "Neutrophos"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Thigh Collection After Renal Transplant Discharge",
+    "note": "Dear Ms. ___,\n\nIt was a pleasure taking care of you at ___. You were admitted \nbecause you had pain, swelling, and redness in your right thigh \nfor over two weeks. You were evaluated by Transplant Surgery, \nand they found that you had a collection of pus and blood, which \nwas drained. You were started on antibiotics for this likely \ninfection, and on day of discharge you will go home with a \nfive-day course of levofloxacin (also called Levaquin). You will \ntake levofloxacin every 48 hours (you will take one 500 mg pill \non ___ and the last one on ___.\n\nPlease follow up with your primary care doctor on ___. \nYou will also be called to get an appointment to see the \nTransplant Surgery team to evaluate your thigh.\n\nPlease have your bandages changed twice a day, and let it be wet \nto dry (as done in the hospital). You will have dilaudid 1 mg \nfor each dressing change (twice daily) on ___ through ___.\n\nYou were also treated by the Renal Transplant team, and your \nhome tacrolimus was increased from 4 mg to 5 mg twice a day \n(please continue to take this new dose). Your Keppra was reduced \nto 250 mg BID because your Creatinine was elevated, but you can \nnow continue your home dose of 500 mg (please follow up with \nyour primary care doctor regarding this).\n\nPlease follow up with your PCP ___ on ___ \n(see date/time/place below).\n\nWe wish you the best,\n\nYour ___ team",
+    "expected_meds": [
+      "Levofloxacin",
+      "Dilaudid",
+      "Tacrolimus",
+      "Keppra"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Sickle Cell Pain Crisis With Dialysis Discharge",
+    "note": "Dear Ms. ___,\n\nYou were treated at the ___ for \npain related to your sickle cell anemia. We gave you medicines \nto help control your pain, and gave you antibiotics to treat any \npotential infection that led to your pain crisis. You developed \na high heart rate during your first dialysis session and \nrequired a stay in the intensive care unit (ICU) for monitoring. \nThis resolved on its own and was likely due to your severe pain. \nAfter a few days, your pain improved and you were discharged \nhome with pain medication.\n\nWhile you were here, we also increased your seizure medication \nafter talking to your neurologist. You should now take \n-Keppra 1250 mg every morning with extra 500 mg at night on days \nof dialysis\n-Vimpat 100 mg every morning with extra 50 mg at night on days \nof dialysis\n\nIt was a pleasure taking care of you, we wish you the best!\nYour ___ Care Team",
+    "expected_meds": [
+      "Keppra",
+      "Vimpat"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Acute Gout Flare and Glaucoma Discharge",
+    "note": "Dear Mr ___, \n\nIt was a pleasure taking care of ___ at ___. ___ were admitted \nwith right toe pain and low blood counts.  Your toe pain was \nfrom an acute gout flare, initially treated with prednisone and \nallopurinol and your colchicine was stopped.  Your blood counts \ncontinued to be low so a bone marrow biopsy was performed which \nshowed marrow suppression consistent with a condition called MDS \n___ syndrome) in addition to colchicine toxicity.  \n___ also developed acute glaucoma during your hospitalization \nand required eye surgery on your left and right eyes.  A fever \ndeveloped when your blood counts were low and antibiotics were \nstarted. ID team was following with ___. It was found that ___ \nhave C difficile diarrhea that improved after treatment. Also, \nyour cough and oxygen demand improved after antibiotic \nintitiation. \n\nYour liver enzymes were slightly elevated, initially thought to \nbe secondary to colchicine overdose however after initial \nimprovement they uptrended slightly again thought to be \nsecondary to one of the antibiotics ___ received during your \nstay called cefepime. After this antibiotic was stopped, your \nliver enzymes starte to decrease.\n\nWe made the following changes in your medication list:\nPlease TAKE Azithromycin 500 mg oral daily through ___ (total \n10 days)\nPlease TAKE flagyl 500 mg tablet every 8 hours through ___\nPlease TAKE Timolol Maleate 0.5% 1 DROP BOTH EYES twice daily  \nPlease TAKE oxycodone 10 mg ___ tablet at bed time for pain as \nneeded\nPlease CONTINUE home allopurinol like prior\nPlease TAKE trazodone as needed for sleep\nPlease STOP prednisone\nPlease STOP colchicine\nPlease STOP percocet\n\nPlease avoid alcoholic beverages if any while taking flagyl. \n\nPlease continue the rest of your home medications the way ___ \nwere taking them at home prior to admission. \n\n___ will receive Neulasta tomorrow ___ at ___\n\n___ will need to repeat your liver enzymes when ___ do your \nnursing visit on ___.\n\nPlease follow-up with your doctors as listed below.",
+    "expected_meds": [
+      "Azithromycin",
+      "Flagyl",
+      "Timolol Maleate",
+      "Oxycodone",
+      "Allopurinol",
+      "Trazodone",
+      "Neulasta"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Kidney Stone With Ureteral Stent Discharge",
+    "note": "Dear Ms. ___,\n\nYou were admitted to ___ because you had a kidney stone which \nwas causing nausea and vomiting. This limited your ability to \ntake medications by mouth.   You developed atrial fibrillation \nwith a rapid rate and required cardioversion (shock) as well as \nIV medicines to control your atrial fibrillation.  You are now \nout of atrial fibrillation and are in sinus (normal) heart \nrhythm.  \nThe cardiologists recommend that you remain on a blood thinner \nfor a month so you will take eliquis twice a day.  Do NOT take \naspirin while you are on eliquis.  \nYou had a stent placed in your ureter because of your kidney \nstones.  As a result of this, you are having cramping pain.  You \nhave been prescribed tamsulosin for your pain.  Please take this \nnightly.  Also, you may take oxybutynin for bladder spasms as \nneeded.  You may take 1 tablet as needed for bladder spasm up to \nevery 8 hours.    You will continue to have blood in your urine \nfor several days and then it will slowly clear but have a pink \ntinge for as long as you have the stent.  You will need to \nfollow up with your PCP, urologist and cardiologist.",
+    "expected_meds": [
+      "Eliquis",
+      "Tamsulosin",
+      "Oxybutynin"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Abdominal Pain After Hysterectomy Discharge",
+    "note": "Dear Ms. ___,\n\nIt was a pleasure to participate in your care here at ___ \n___! You were admitted for \nevaluation and management of abdominal pain. We believe that \nyour pain was a result of inflammation from sutures from your \nrecent hysterectomy, as well as some musculoskeletal strain. \nYour pain improved dramatically with ketorolac, which reduced \nthe inflammation.\n\nPlease note, the following changes have been made to your \nmedications:\nSTART:\nCiprofloxacin 250mg for 1 more dose this evening at 8pm\n\nCHANGE:\nIncrease dosing interval of Tizanidine 2mg to three times daily\n\nContinue all of your other medications as you had prior to this \nadmission.\n\nSee below for your follow-up appointments. In addition, the \nradiologists suggested that you may need a study to look at your \nesophagus as an outpatient. Please suggest this with Dr. ___.",
+    "expected_meds": [
+      "Ciprofloxacin",
+      "Tizanidine"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Schizophrenia With Orthostatic Hypotension Discharge",
+    "note": "Dear Mr. ___,\n\nIt was a pleasure caring for you here at the ___ \n___. \n\nYou came into the hospital because the doctors at your ___ \nliving facility were concerned that you weren't eating or \ndrinking well and that you were not interested in participating \nin activities or taking your medications. This was thought to be \nin part due to your previously diagnosed depression and \nschizophrenia. You were also found to have very low blood \npressures when you stand (orthostatic hypotension). We did \nseveral tests to rule out reversible causes of your weight loss \nand low blood pressure. We found an abnormal protein in your \nblood concerning for an illness called Monoclonal Gammopathy of \nUndetermined Significance. We did not do a biopsy to try \ndiagnose an illness called Amyloid which can also sometimes \ncause orthostatic hypotension because per discussion with you \nhealthcare proxy, it was determined that you would not want \nchemotherapy to treat this. We did a colonoscopy, which showed \nno cancer but did show 2 polyps, which were removed. You will \nneed another colonoscopy in ___ years. We did a CT scan of your \nchest, which showed a new nodule in your lung. It was \nrecommended that you have follow up of this nodule in a few \nmonths after you leave the hospital.\n\nOur psychiatry team met with you while you were in the hospital, \nand recommended you continue on your home olanzepine initially. \nWhen you started having orthostatic hypotension, we transitioned \nyou to haldol 3 mg as olanzapine cans sometimes worsen this \ncondition. \n\nThe following changes were made to your medications:\nSTOP taking\n1. Olanzapine 10 mg PO DAILY \n\nSTART taking\n2. Haloperidol 3 mg PO at bedtime \n\nPlease take all of your medications as detailed in this \ndischarge summary. If you experience any of the danger signs \nlisted below, please call your primary care provider or come to \nthe emergency department immediately.\n\nWe wish you all the best in your recovery.\n\nSincerely,\nYour ___ Medicine Team",
+    "expected_meds": [
+      "Haloperidol"
+    ]
+  }
+]
