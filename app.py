@@ -492,8 +492,7 @@ st.markdown(
 # ---------------------------------------------------------------------------
 # Top Navigation Bar (Matches Mockup Top Strip)
 # ---------------------------------------------------------------------------
-nav_left, nav_spacer, nav_home, nav_demo, nav_eval = st.columns([3.2, 4.2, 1.1, 1.1, 1.3])
-
+nav_left, nav_spacer, nav_home, nav_eval = st.columns([3.5, 5.1, 1.1, 1.3])
 with nav_left:
     st.markdown(
         """
@@ -516,16 +515,6 @@ with nav_home:
         use_container_width=True,
     ):
         st.session_state["nav_page"] = "Home"
-        st.rerun()
-
-with nav_demo:
-    if st.button(
-        "Demo",
-        key="nav_demo_btn",
-        type="primary" if st.session_state["nav_page"] == "Demo" else "secondary",
-        use_container_width=True,
-    ):
-        st.session_state["nav_page"] = "Demo"
         st.rerun()
 
 with nav_eval:
@@ -561,11 +550,7 @@ st.markdown(
 # ===========================================================================
 # PAGE 1 & 2: HOME / DEMO WORKSPACE
 # ===========================================================================
-if st.session_state["nav_page"] in ("Home", "Demo"):
-    # If user clicked "Demo" in top nav and no output is loaded yet, preload Sample #1 automatically
-    if st.session_state["nav_page"] == "Demo" and not st.session_state["note_input"] and samples:
-        st.session_state["note_input"] = samples[0]["note"]
-        st.session_state["active_title"] = samples[0]["title"]
+if st.session_state["nav_page"] == "Home":
 
     left_col, right_col = st.columns([1.65, 1.0], gap="large")
 
