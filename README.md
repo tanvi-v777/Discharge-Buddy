@@ -31,3 +31,8 @@ Discharge-Buddy/
 └── data/
     ├── sample_notes.json  # 15 anonymized hospital discharge notes
     └── results.json       # Generated evaluation benchmark metrics
+
+---
+
+## AI Usage disclaimer
+The ideation was done entirely by me, code was written using Gemini Hydrogen model, verified and debugged by me. The logo and user interface were completely designed and executed by me.
